@@ -1,8 +1,7 @@
 C2
-I2
 IC
-W1
 XTAL
 capacitor
+diode
 push_button
 screw

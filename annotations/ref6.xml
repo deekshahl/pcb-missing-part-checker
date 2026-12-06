@@ -239,4 +239,16 @@
 			<ymax>554</ymax>
 		</bndbox>
 	</object>
+	<object>
+		<name>capacitor</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>456</xmin>
+			<ymin>102</ymin>
+			<xmax>545</xmax>
+			<ymax>153</ymax>
+		</bndbox>
+	</object>
 </annotation>

@@ -432,18 +432,6 @@
 		</bndbox>
 	</object>
 	<object>
-		<name>XTAL</name>
-		<pose>Unspecified</pose>
-		<truncated>0</truncated>
-		<difficult>0</difficult>
-		<bndbox>
-			<xmin>287</xmin>
-			<ymin>105</ymin>
-			<xmax>329</xmax>
-			<ymax>137</ymax>
-		</bndbox>
-	</object>
-	<object>
 		<name>push_button</name>
 		<pose>Unspecified</pose>
 		<truncated>0</truncated>
@@ -504,30 +492,6 @@
 		</bndbox>
 	</object>
 	<object>
-		<name>W1</name>
-		<pose>Unspecified</pose>
-		<truncated>1</truncated>
-		<difficult>0</difficult>
-		<bndbox>
-			<xmin>56</xmin>
-			<ymin>371</ymin>
-			<xmax>102</xmax>
-			<ymax>408</ymax>
-		</bndbox>
-	</object>
-	<object>
-		<name>W1</name>
-		<pose>Unspecified</pose>
-		<truncated>0</truncated>
-		<difficult>0</difficult>
-		<bndbox>
-			<xmin>545</xmin>
-			<ymin>268</ymin>
-			<xmax>587</xmax>
-			<ymax>309</ymax>
-		</bndbox>
-	</object>
-	<object>
 		<name>push_button</name>
 		<pose>Unspecified</pose>
 		<truncated>0</truncated>
@@ -561,6 +525,18 @@
 			<ymin>331</ymin>
 			<xmax>256</xmax>
 			<ymax>387</ymax>
+		</bndbox>
+	</object>
+	<object>
+		<name>diode</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>262</xmin>
+			<ymin>209</ymin>
+			<xmax>305</xmax>
+			<ymax>297</ymax>
 		</bndbox>
 	</object>
 </annotation>

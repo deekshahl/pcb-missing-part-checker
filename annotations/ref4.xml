@@ -60,15 +60,39 @@
 		</bndbox>
 	</object>
 	<object>
-		<name>capacitor</name>
+		<name>C2</name>
 		<pose>Unspecified</pose>
 		<truncated>0</truncated>
 		<difficult>0</difficult>
 		<bndbox>
-			<xmin>41</xmin>
-			<ymin>529</ymin>
-			<xmax>92</xmax>
-			<ymax>587</ymax>
+			<xmin>495</xmin>
+			<ymin>364</ymin>
+			<xmax>521</xmax>
+			<ymax>396</ymax>
+		</bndbox>
+	</object>
+	<object>
+		<name>C2</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>465</xmin>
+			<ymin>742</ymin>
+			<xmax>490</xmax>
+			<ymax>783</ymax>
+		</bndbox>
+	</object>
+	<object>
+		<name>C2</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>164</xmin>
+			<ymin>744</ymin>
+			<xmax>191</xmax>
+			<ymax>785</ymax>
 		</bndbox>
 	</object>
 	<object>
@@ -77,10 +101,10 @@
 		<truncated>0</truncated>
 		<difficult>0</difficult>
 		<bndbox>
-			<xmin>42</xmin>
-			<ymin>591</ymin>
-			<xmax>96</xmax>
-			<ymax>650</ymax>
+			<xmin>310</xmin>
+			<ymin>280</ymin>
+			<xmax>339</xmax>
+			<ymax>299</ymax>
 		</bndbox>
 	</object>
 	<object>
@@ -89,10 +113,10 @@
 		<truncated>0</truncated>
 		<difficult>0</difficult>
 		<bndbox>
-			<xmin>38</xmin>
-			<ymin>660</ymin>
-			<xmax>94</xmax>
-			<ymax>718</ymax>
+			<xmin>310</xmin>
+			<ymin>307</ymin>
+			<xmax>329</xmax>
+			<ymax>317</ymax>
 		</bndbox>
 	</object>
 	<object>
@@ -101,10 +125,46 @@
 		<truncated>0</truncated>
 		<difficult>0</difficult>
 		<bndbox>
-			<xmin>37</xmin>
-			<ymin>719</ymin>
-			<xmax>92</xmax>
-			<ymax>771</ymax>
+			<xmin>489</xmin>
+			<ymin>430</ymin>
+			<xmax>517</xmax>
+			<ymax>449</ymax>
+		</bndbox>
+	</object>
+	<object>
+		<name>C2</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>501</xmin>
+			<ymin>130</ymin>
+			<xmax>542</xmax>
+			<ymax>153</ymax>
+		</bndbox>
+	</object>
+	<object>
+		<name>C2</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>120</xmin>
+			<ymin>135</ymin>
+			<xmax>162</xmax>
+			<ymax>157</ymax>
+		</bndbox>
+	</object>
+	<object>
+		<name>C2</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>229</xmin>
+			<ymin>100</ymin>
+			<xmax>267</xmax>
+			<ymax>125</ymax>
 		</bndbox>
 	</object>
 </annotation>

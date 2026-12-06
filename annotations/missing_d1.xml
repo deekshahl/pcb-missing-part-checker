@@ -24,7 +24,7 @@
 		</bndbox>
 	</object>
 	<object>
-		<name>SCREW</name>
+		<name>screw</name>
 		<pose>Unspecified</pose>
 		<truncated>0</truncated>
 		<difficult>0</difficult>
@@ -525,30 +525,6 @@
 			<ymin>204</ymin>
 			<xmax>24</xmax>
 			<ymax>219</ymax>
-		</bndbox>
-	</object>
-	<object>
-		<name>W1</name>
-		<pose>Unspecified</pose>
-		<truncated>1</truncated>
-		<difficult>0</difficult>
-		<bndbox>
-			<xmin>57</xmin>
-			<ymin>369</ymin>
-			<xmax>101</xmax>
-			<ymax>408</ymax>
-		</bndbox>
-	</object>
-	<object>
-		<name>W1</name>
-		<pose>Unspecified</pose>
-		<truncated>0</truncated>
-		<difficult>0</difficult>
-		<bndbox>
-			<xmin>543</xmin>
-			<ymin>265</ymin>
-			<xmax>586</xmax>
-			<ymax>309</ymax>
 		</bndbox>
 	</object>
 </annotation>
